@@ -10,6 +10,7 @@ public class LearnInterfaces {
         c1.Sleeping();
         System.out.println("There are "+ Bird.legs + " legs of " + c1.nameOfBird);
 //      Bird.legs = 3; // we can't update final value
+        c1.stays();
 
         System.out.println();
 
@@ -79,6 +80,6 @@ class AllTogether implements Bird, Animal{      // here, a single subclass can i
 
     @Override
     public void Sleeping(String nameOfBird, String nameOfAnimal) {  // here method overloading happened because void sleeping() was even present in interface Bird so that's why we took 2 parameters because for interface Bird sleeping parameter is also used with the same number of parameters
-        System.out.println(nameOfAnimal + " is sleeping");
+        System.out.println(nameOfAnimal + " is sleeping and " + nameOfBird + " is not" );
     }
 }
