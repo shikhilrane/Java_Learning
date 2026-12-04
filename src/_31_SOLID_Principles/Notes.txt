@@ -1,0 +1,71 @@
+Solid Principles :
+    1. Solid Principles are a set of design principles in object-oriented programming that help developers create more maintainable, flexible, and scalable software.
+    2. The acronym SOLID stands for:
+        - S: Single Responsibility Principle (SRP)
+        - O: Open/Closed Principle (OCP)
+        - L: Liskov Substitution Principle (LSP)
+        - I: Interface Segregation Principle (ISP)
+        - D: Dependency Inversion Principle (DIP)
+
+        A. - S: Single Responsibility Principle (SRP) :
+            1. Definition: A class should have only one reason to change, meaning it should have only one responsibility or job.
+            2. It is use because if a class can have multiple responsibilities, it can become difficult to maintain and understand.
+            3. By adhering to SRP, we can create classes that are easier to manage and modify.
+            4. We can have multiple methods in a class, but they should all be related to the same responsibility.
+            5. Benefits:
+                - Improves code maintainability
+                - Reduces complexity
+                - Makes the code easier to understand and test
+            6. Example: If a class is responsible for both data access and business logic, it should be split into two separate classes.
+
+        B. - O: Open/Closed Principle (OCP) :
+            1. Definition: Software entities (classes, modules, functions, etc.) should be open for extension but closed for modification.
+            2. It is used to allow the behavior of a module to be extended without modifying its source code.
+            3. By following OCP, we can add new functionality without changing existing code, reducing the risk of introducing bugs.
+            4. Closed for modification does not mean that the code cannot be changed, but rather that it should not be changed in a way that affects existing functionality
+            5. Benefits:
+                - Enhances code reusability
+                - Reduces the risk of breaking existing functionality
+                - Encourages the use of polymorphism and abstraction
+            6. Example: Using interfaces or abstract classes to define a contract that can be implemented by different classes.
+
+        C. - L: Liskov Substitution Principle (LSP) :
+            1. Definition: Objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program.
+            2. It is used to ensure that a subclass can be used in place of its superclass without causing unexpected behavior.
+            3. By adhering to LSP, we can create a hierarchy of classes that can be used interchangeably, promoting code reusability and flexibility.
+            4. Benefits:
+                - Improves code maintainability
+                - Encourages the use of polymorphism
+                - Reduces the risk of introducing bugs
+            5. Example: If a method expects an object of type Animal, it should be able to accept any subclass of Animal (e.g., Dog, Cat) without causing errors.
+
+        D. - I: Interface Segregation Principle (ISP) :
+            1. Definition: Clients should not be forced to depend on interfaces they do not use.
+            2. It is used to create smaller, more specific interfaces that are tailored to the needs of the clients, rather than having a large, general-purpose interface.
+            3. By following ISP, we can reduce the coupling between classes and make the code more flexible and easier to maintain.
+            4. Benefits:
+                - Reduces code complexity
+                - Improves code maintainability
+                - Encourages the use of composition over inheritance
+            5. Example: Instead of having a single interface with many methods, we can create multiple smaller interfaces that are specific to the needs of different clients.
+
+        E. - D: Dependency Inversion Principle (DIP) :
+            1. Definition: High-level modules should not depend on low-level modules. Both should depend on abstractions. Abstractions should not depend on details. Details should depend on abstractions
+            2. It is used to decouple high-level and low-level modules, allowing for more flexible and maintainable code.
+            3. By adhering to DIP, we can create a system where changes in low-level modules do not affect high-level modules, promoting code reusability and flexibility.
+            4. Benefits:
+                - Reduces code coupling
+                - Improves code maintainability
+                - Encourages the use of dependency injection and inversion of control
+            5. Example: Instead of a high-level module directly instantiating a low-level module, it can depend on an interface or abstract class that the low-level module implements. This allows for easier swapping of implementations without changing the high-level module.
+
+ISP vs LSP :
+    1. ISP : Don't break expected behavior when replacing one implementation with another.
+    2. LSP : Don't force a class to implement unnecessary methods.
+
+SOLID Principles – One-Line Notes
+    1. SRP (Single Responsibility Principle):** Ek class ki sirf ek responsibility honi chahiye, jaise `OrderService`, `PaymentService` aur `BillingService` alag-alag tasks handle karte hain.
+    2. OCP (Open/Closed Principle): Class extension ke liye open aur modification ke liye closed honi chahiye.
+    3. LSP (Liskov Substitution Principle): Child class ka object parent type ki jagah use karne par expected behaviour break nahi hona chahiye, jaise `Crypto` ko refund support karne ke liye force nahi karna chahiye.
+    4. ISP (Interface Segregation Principle): Kisi class ko unnecessary methods implement karne ke liye force nahi karna chahiye, jaise `Coder`, `Tester` aur `Deployer` ke separate interfaces banana.
+    5. DIP (Dependency Inversion Principle): High-level class ko concrete classes ke bajaye abstraction par depend hona chahiye, jaise `UserService` directly MySQL ya MongoDB par nahi, balki `Database` interface par depend karta hai.
